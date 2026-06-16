@@ -1,0 +1,7 @@
+apache-airflow = 3.2.2
+snowflake-connector-python = 4.6.0
+pandas = 3.0.3
+requests = 2.34.2
+python-dotenv = 1.2.2
+dbt-snowflake = 1.11.5
+
